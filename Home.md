@@ -21,8 +21,7 @@ From the Default Encoding dropdown list, choose the default encoding for your pr
 
 
 5. Put the folow code in there (doctrineconnection.php)
-
- <?php
+<?php
 return array(
   'doctrine' => array(
     'connection' => array(
