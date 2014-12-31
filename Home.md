@@ -4,7 +4,7 @@
 
 
 ## This article describe how to run the site in a few steps on your enviromnent.
-### Recommendations: NETBEANS, APACHE Web Server, PHP, MySQL, 
+### Recommendations: NETBEANS, APACHE Web Server, PHP, MySQL, Composer
 
 1. Clone or download the complete source code to your desktop.
 
@@ -45,6 +45,41 @@ return array(
   ` extension=php_gd2.dll`
   ` extension=php_mysql.dll`
   ` extension=php_mysqli.dll `
+
+8. Go to your apache installation folder and edit the vhost file. copy and paste the folloew code in.
+   ` <VirtualHost *:80>
+    ServerName sa2014.local
+    ServerAlias sa2014.local
+    ServerAdmin administrator
+    DocumentRoot "C:/YOUR PROJECT DESTINATION FOLDER /public"
+    ErrorLog "logs/localhost.is-by.us-error.log"
+    CustomLog "logs/localhost.is-by.us-access.log" common
+ 
+    <Directory "C:/ YOUR PROJECT DESTINATION FOLDER /public">    
+        Options Indexes FollowSymLinks
+        AllowOverride All   
+        Require all granted
+    </Directory>
+</VirtualHost>   `
+
+9. Restart your apache web service
+
+10. Open up cmd and browse to your Installation folder.
+
+11. Enter in cmd ` composer install `
+
+12. Enter in cmd ` composer update `
+
+13. Open up cmd and browse to your Installation folder vendor/bin/ 
+    
+14. Enter in cmd `doctrine-module orm:validate-schema` and `doctrine-module orm:schema-tool:create`
+
+15. Go to your MySQL Installation and put the follow code per command line on your database:
+    <p>`INSERT INTO `role` (`id`, `parent_id`, `roleId`) VALUES (1, NULL, 'guest');` </p>
+    <p>`INSERT INTO `role` (`id`, `parent_id`, `roleId`) VALUES (2, 1, 'user');` </p>
+    <p>`INSERT INTO `role` (`id`, `parent_id`, `roleId`) VALUES (3, 2, 'admin');` </p>
+
+
 
 
 
