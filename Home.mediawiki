@@ -6,6 +6,7 @@
 ## This article describe how to run the site in a few steps on your enviromnent.
 ### Recommendations: NETBEANS, APACHE Web Server, PHP, MySQL, Composer
 
+
 1. Clone or download the complete source code to your desktop.
 
 2. Start Netbeans.
