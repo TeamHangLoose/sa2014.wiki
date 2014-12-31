@@ -7,9 +7,9 @@
 
 1. Clone or download the complete source code to your desktop.
 
-2. (We recommend Netbeans to use).
+2. Start Netbeans.
 In the Projects area, choose PHP Application with Existing Sources and click Next.
 The New PHP Project > Name and Location panel opens. In the Project Name text field, enter the name of the project. In the Project Name text field, enter the name of the project.
 In the Sources Folder field, specify the folder from where you want to import the source files.
-Note: If you are going to run the project on a local web server, do not forget to specify copying the source files to it.
+From the Default Encoding dropdown list, choose the default encoding for your project. If you want to store NetBeans metadata in a different location than your source files, select "Put NetBeans metadata into a separate directory." For example, you might want to store your sources in your document root but the NetBeans metadata in your NetBeansProjects directory
 
