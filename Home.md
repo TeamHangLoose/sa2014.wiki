@@ -20,6 +20,7 @@ From the Default Encoding dropdown list, choose the default encoding for your pr
 
 
 5. Put the folow code in there (doctrineconnection.php)
+   `
    <?php
 return array(
   'doctrine' => array(
@@ -32,7 +33,7 @@ return array(
           'user'     => 'YOUR-MySQL USER',
           'password' => 'YOUR-MySQL PASSWORD',
           'dbname'   => 'YOUR DATABASENAME',
-)))));
+)))));`
 
 6. Go to yut hosts file in your OS and create a new entry like: 127.0.0.1   sa2014.local
 
