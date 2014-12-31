@@ -20,20 +20,19 @@ From the Default Encoding dropdown list, choose the default encoding for your pr
 
 
 5. Put the folow code in there (doctrineconnection.php)
-   `
-   <?php
-return array(
-  'doctrine' => array(
-    'connection' => array(
-      'orm_default' => array(
-        'driverClass' =>'Doctrine\DBAL\Driver\PDOMySql\Driver',
-        'params' => array(
-          'host'     => 'localhost',
-          'port'     => '3306',
-          'user'     => 'YOUR-MySQL USER',
-          'password' => 'YOUR-MySQL PASSWORD',
-          'dbname'   => 'YOUR DATABASENAME',
-)))));`
+ <p>`<?php` </p>
+<p>`return array(` </p>
+  <p>`'doctrine' => array(` </p>
+    <p>`'connection' => array(` </p>
+      <p>`'orm_default' => array(` </p>
+        <p>`'driverClass' =>'Doctrine\DBAL\Driver\PDOMySql\Driver',` </p>
+        <p>`'params' => array(` </p>
+          <p>`'host'     => 'localhost',` </p>
+         <p>` 'port'     => '3306',` </p>
+         <p>` 'user'     => 'YOUR-MySQL USER',` </p>
+         <p>` 'password' => 'YOUR-MySQL PASSWORD',` </p>
+         <p>` 'dbname'   => 'YOUR DATABASENAME',` </p>
+<p>`)))));` </p>
 
 6. Go to yut hosts file in your OS and create a new entry like:
    ` 127.0.0.1   sa2014.local `
