@@ -32,18 +32,18 @@ From the Default Encoding dropdown list, choose the default encoding for your pr
          <p>` 'user'     => 'YOUR-MySQL USER',` </p>
          <p>` 'password' => 'YOUR-MySQL PASSWORD',` </p>
          <p>` 'dbname'   => 'YOUR DATABASENAME',` </p>
-<p>`)))));` </p>
+      <p>` )))));` </p>
 
 6. Go to yut hosts file in your OS and create a new entry like:
    ` 127.0.0.1   sa2014.local `
 
 7. In the php installtion folder search tthe php.ini file. Follow extensions must be enabled by erase the # 
-   ` extension=php_openssl.dll`
-  ` extension=php_pdo_mysql.dll`
-  ` extension=php_fileinfo.dll`
-  ` extension=php_gd2.dll`
-  ` extension=php_mysql.dll`
-  ` extension=php_mysqli.dll `
+  <p>` extension=php_openssl.dll` </p>
+  <p>` extension=php_pdo_mysql.dll` </p>
+  <p>` extension=php_fileinfo.dll` </p>
+  <p>` extension=php_gd2.dll` </p>
+  <p>`extension=php_mysql.dll` </p>
+  <p>`extension=php_mysqli.dll ` </p>
 
 8. Go to your apache installation folder and edit the vhost file. copy and paste the folloew code in.
    ` <VirtualHost *:80>
