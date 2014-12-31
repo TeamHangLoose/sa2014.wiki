@@ -59,7 +59,7 @@ From the Default Encoding dropdown list, choose the default encoding for your pr
         AllowOverride All   
         Require all granted
     </Directory>
-</VirtualHost>   `
+</VirtualHost>  `
 
 9. Restart your apache web service
 
