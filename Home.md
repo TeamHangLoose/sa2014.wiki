@@ -8,5 +8,4 @@
 1. Clone or download the complete source code to your desktop.
 
 2. (We recommend Netbeans to use).
-
-2.1
+In the Projects area, choose PHP Application with Existing Sources and click Next. The New PHP Project > Name and Location panel opens.
