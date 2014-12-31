@@ -35,15 +35,16 @@ return array(
           'dbname'   => 'YOUR DATABASENAME',
 )))));`
 
-6. Go to yut hosts file in your OS and create a new entry like: 127.0.0.1   sa2014.local
+6. Go to yut hosts file in your OS and create a new entry like:
+   ` 127.0.0.1   sa2014.local `
 
 7. In the php installtion folder search tthe php.ini file. Follow extensions must be enabled by erase the # 
-   extension=php_openssl.dll
-   extension=php_pdo_mysql.dll
-   extension=php_fileinfo.dll
-   extension=php_gd2.dll
-   extension=php_mysql.dll
-   extension=php_mysqli.dll
+   ` extension=php_openssl.dll`
+  ` extension=php_pdo_mysql.dll`
+  ` extension=php_fileinfo.dll`
+  ` extension=php_gd2.dll`
+  ` extension=php_mysql.dll`
+  ` extension=php_mysqli.dll `
 
 
 
