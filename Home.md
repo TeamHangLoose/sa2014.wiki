@@ -40,15 +40,15 @@ return array(
    ` 127.0.0.1   sa2014.local `
 
 7. In the php installtion folder search tthe php.ini file. Follow extensions must be enabled by erase the # 
-  <p>` extension=php_openssl.dll` </p>
-  <p>` extension=php_pdo_mysql.dll` </p>
-  <p>` extension=php_fileinfo.dll` </p>
-  <p>` extension=php_gd2.dll` </p>
-  <p>`extension=php_mysql.dll` </p>
-  <p>`extension=php_mysqli.dll ` </p>
+  <p> ` extension=php_openssl.dll` </p>
+  <p> ` extension=php_pdo_mysql.dll` </p>
+  <p> ` extension=php_fileinfo.dll` </p>
+  <p> ` extension=php_gd2.dll` </p>
+  <p> `extension=php_mysql.dll` </p>
+  <p> `extension=php_mysqli.dll ` </p>
 
 8. Go to your apache installation folder and edit the vhost file. copy and paste the folloew code in.
-   ` <VirtualHost *:80>
+   <VirtualHost *:80>
     ServerName sa2014.local
     ServerAlias sa2014.local
     ServerAdmin administrator
@@ -61,7 +61,7 @@ return array(
         AllowOverride All   
         Require all granted
     </Directory>
-</VirtualHost>  `
+   </VirtualHost>  `
 
 9. Restart your apache web service
 
