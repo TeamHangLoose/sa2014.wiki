@@ -55,8 +55,7 @@ return array(
     ServerAdmin administrator
     DocumentRoot "C:/YOUR PROJECT DESTINATION FOLDER /public"
     ErrorLog "logs/localhost.is-by.us-error.log"
-    CustomLog "logs/localhost.is-by.us-access.log" common
- 
+    CustomLog "logs/localhost.is-by.us-access.log" common 
     <Directory "C:/ YOUR PROJECT DESTINATION FOLDER /public">    
         Options Indexes FollowSymLinks
         AllowOverride All   
