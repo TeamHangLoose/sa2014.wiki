@@ -45,7 +45,8 @@ return array(
   <p> ` extension=php_fileinfo.dll` </p>
   <p> ` extension=php_gd2.dll` </p>
   <p> `extension=php_mysql.dll` </p>
-  <p> `extension=php_mysqli.dll ` </p>
+  <p> `extension=php_fileinfo.dll ` </p>
+  <p> `extension=php_gd2.dll ` </p>
 
 8. Go to your apache installation folder and edit the vhost file. copy and paste the folloew code in.
    <VirtualHost *:80>
