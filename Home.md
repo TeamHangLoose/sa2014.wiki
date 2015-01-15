@@ -36,7 +36,7 @@ return array(
    ))))); `
 
 
-6. Go to yut hosts file in your OS and create a new entry like:
+6. Go to your hosts file in your OS and create a new entry like:
    ` 127.0.0.1   sa2014.local `
 
 7. In the php installtion folder search tthe php.ini file. Follow extensions must be enabled by erase the # 
@@ -49,7 +49,7 @@ return array(
   <p> `extension=php_gd2.dll ` </p>
 
 8. Go to your apache installation folder and edit the vhost file. copy and paste the folloew code in.
-   <VirtualHost *:80>
+  ` <VirtualHost *:80>
     ServerName sa2014.local
     ServerAlias sa2014.local
     ServerAdmin administrator
